@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /e/实训/产品/homework-grader -type f -not -path \"*/\\\\.*\" -not -path \"*/node_modules/*\" -not -path \"*/__pycache__/*\")"
+    ]
+  }
+}
